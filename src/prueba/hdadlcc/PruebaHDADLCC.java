@@ -14,7 +14,7 @@ public class PruebaHDADLCC {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("Hola mundo en Java");
+        System.out.println("Hola mundo en Java Hector De La Cruz");
     }
     
 }
